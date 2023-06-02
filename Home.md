@@ -1,6 +1,6 @@
 Welcome to the unreal-map-flipper wiki!
 
-# Optimal workflow with -all:
+# Optimal workflow with --all:
 
 Add the relevant folders to your Windows Explorer Quick Access list (the game's Maps folder, the repo's in folder where you tell UnrealEd to export to, the repo's out folder where this program writes to, and the repo's maps folder where you save the UnrealEd .dx file to)
 
