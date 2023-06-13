@@ -17,3 +17,15 @@ stairs under the hand had an issue
 BSP issue up to the fan room
 
 ![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/741de675-333c-417d-be2c-d706e0309698)
+
+# 14_Oceanlab
+
+Invisible geometry along this edge in Oceanlab
+
+![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/01305bf1-1492-42ce-83f1-a517a18fb20e)
+
+$ 15_Page
+
+underwater with bad BSP settings, this fixes it
+
+![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/bbdbee83-7b7f-4e98-8d69-ec6e0d5cd30d)
