@@ -20,6 +20,8 @@ BSP issue up to the fan room
 
 ![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/741de675-333c-417d-be2c-d706e0309698)
 
+use optimal and 0
+
 # 14_Oceanlab
 
 Invisible geometry along this edge in Oceanlab
