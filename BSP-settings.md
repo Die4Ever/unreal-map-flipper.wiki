@@ -26,6 +26,6 @@ Invisible geometry along this edge in Oceanlab
 
 # 15_Page
 
-underwater with bad BSP settings, this fixes it
+underwater with bad BSP settings, this fixes it (maybe inconsistent?)
 
-![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/bbdbee83-7b7f-4e98-8d69-ec6e0d5cd30d)
+![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/18e3177b-eea4-4fcf-b482-8251d137e834)
