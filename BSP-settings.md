@@ -7,3 +7,13 @@ Bad BSP settings can cause you to hit something on the way down the tube and die
 Brush124
 
 ![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/4d5b1ce6-201e-417e-ab1e-b7e84cc49abe)
+
+# 06 MJ12Lab
+
+stairs under the hand had an issue
+
+# 09_NYC_SHIPBELOW
+
+BSP issue up to the fan room
+
+![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/741de675-333c-417d-be2c-d706e0309698)
