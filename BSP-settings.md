@@ -12,6 +12,8 @@ Brush124
 
 stairs under the hand had an issue
 
+optimal and 0 seems to fix it
+
 # 09_NYC_SHIPBELOW
 
 BSP issue up to the fan room
