@@ -28,8 +28,8 @@ Invisible geometry along this edge in Oceanlab
 
 ![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/01305bf1-1492-42ce-83f1-a517a18fb20e)
 
+Lame / 50 seemed to fix this
+
 # 15_Page
 
-underwater with bad BSP settings, this fixes it (maybe inconsistent?)
-
-![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/18e3177b-eea4-4fcf-b482-8251d137e834)
+underwater with bad BSP settings, Good / 0 seemed to fix it (maybe inconsistent?)
