@@ -1,3 +1,9 @@
+For most Deus Ex maps we just use the default settings of Good/15
+
+![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/74fd4b5e-c536-4ba8-a865-69a3e36938cd)
+
+But here are the exceptions:
+
 # 06_HongKong_Storage.dx
 
 Bad BSP settings can cause you to hit something on the way down the tube and die. Recommended to use are "Optimal" and "Minimize cuts" to 0
