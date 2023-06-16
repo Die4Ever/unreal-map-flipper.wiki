@@ -4,6 +4,10 @@ For most Deus Ex maps we just use the default settings of Good/15
 
 But here are the exceptions:
 
+# 02 Street
+
+ladder to hotel roof doesn't work, and the elevator door going from the basement to warehouse doesn't open
+
 # 06_HongKong_Storage.dx
 
 Bad BSP settings can cause you to hit something on the way down the tube and die. Recommended to use are "Optimal" and "Minimize cuts" to 0
@@ -19,6 +23,10 @@ Brush124
 stairs under the hand had an issue
 
 optimal and 0 seems to fix it
+
+# 06 Storage
+
+catwalks above the UC at the base of the ladder have no collision
 
 # 09_NYC_SHIPBELOW
 
