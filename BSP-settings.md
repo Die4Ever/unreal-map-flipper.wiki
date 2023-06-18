@@ -8,6 +8,10 @@ But here are the exceptions:
 
 ladder to hotel roof doesn't work, and the elevator door going from the basement to warehouse doesn't open
 
+# 03 Airfield
+
+the water at the dock wasn't working, Optimal/0 fixed it
+
 # 06_HongKong_Storage.dx
 
 Bad BSP settings can cause you to hit something on the way down the tube and die. Recommended to use are "Optimal" and "Minimize cuts" to 0
