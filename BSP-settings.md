@@ -8,6 +8,8 @@ But here are the exceptions:
 
 ladder to hotel roof doesn't work, and the elevator door going from the basement to warehouse doesn't open
 
+Optimal/0 fixed it
+
 # 03 Airfield
 
 the water at the dock wasn't working, Optimal/0 fixed it
