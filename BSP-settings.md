@@ -14,9 +14,11 @@ the water at the dock wasn't working, Optimal/0 fixed it
 
 # 06_HongKong_Storage.dx
 
-Bad BSP settings can cause you to hit something on the way down the tube and die. Recommended to use are "Optimal" and "Minimize cuts" to 0
+Bad BSP settings can cause you to hit something on the way down the tube and die. Recommended to use are "Optimal" and "Minimize cuts" to 30
 
 ![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/bcd18fa2-003b-4d00-8b16-4a7a3351da0a)
+
+also there can be issues with the catwalks above the UC
 
 Brush124
 
