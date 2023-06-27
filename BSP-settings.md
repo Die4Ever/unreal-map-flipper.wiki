@@ -8,6 +8,8 @@ But here are the exceptions:
 
 the UNATCO gates can be tricky, sometimes being invisible from inside, or if you jump with speed aug in between the gates you might die
 
+it's also possible for the stairs inside the base of the statue to have issues, above the jail
+
 ![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/69e30988-d5de-475d-bf05-bb66253b7751)
 
 # 02 Street
