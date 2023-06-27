@@ -18,6 +18,14 @@ ladder to hotel roof doesn't work, and the elevator door going from the basement
 
 Optimal/0 fixed it
 
+# 03 brooklyn bridge station
+
+area near fixing the water has rendering issues
+
+![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/d790651b-b4f1-487b-8a08-d4d2f6d9acaf)
+
+![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/e90e7c9d-a96d-4bea-b6f0-d937ec80bc70)
+
 # 03 Airfield
 
 the water at the dock wasn't working, Optimal/0 fixed it
