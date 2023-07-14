@@ -22,7 +22,9 @@ Optimal/0 fixed it
 
 # 03 brooklyn bridge station
 
-area near fixing the water has rendering issues
+use Good/50
+
+area near fixing the water had rendering issues
 
 ![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/d790651b-b4f1-487b-8a08-d4d2f6d9acaf)
 
