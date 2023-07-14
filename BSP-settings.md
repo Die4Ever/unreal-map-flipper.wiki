@@ -6,6 +6,8 @@ But here are the exceptions:
 
 # 01 LibertyIsland
 
+use Lame/50
+
 the UNATCO gates can be tricky, sometimes being invisible from inside, or if you jump with speed aug in between the gates you might die
 
 it's also possible for the stairs inside the base of the statue to have issues, above the jail
