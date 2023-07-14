@@ -54,6 +54,8 @@ optimal and 0 seems to fix it
 
 # 06 Storage
 
+I don't remember what settings fixed this map, but probably optimal/0 like the others
+
 catwalks above the UC at the base of the ladder have no collision
 
 # 09_NYC_SHIPBELOW
