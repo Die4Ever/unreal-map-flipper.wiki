@@ -20,6 +20,12 @@ ladder to hotel roof doesn't work, and the elevator door going from the basement
 
 Optimal/0 fixed it
 
+# 02 warehouse
+
+use optimal/0
+
+backtracking had a death zone when jumping over the fence
+
 # 03 brooklyn bridge station
 
 use Good/50
