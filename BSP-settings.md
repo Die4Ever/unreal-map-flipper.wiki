@@ -66,6 +66,14 @@ BSP issue up to the fan room
 
 use optimal and 0
 
+# 10 Paris Catacombs (first map not tunnels)
+
+use good/70, this one was very tricky
+
+ladder down to the radioactive room didn't work
+
+![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/c68f0def-e703-4770-8554-be7e1d14e7fc)
+
 # 14_Oceanlab
 
 Invisible geometry along this edge in Oceanlab
