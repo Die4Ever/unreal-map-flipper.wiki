@@ -80,6 +80,10 @@ ladder down to the radioactive room didn't work
 
 ![image](https://github.com/Die4Ever/unreal-map-flipper/assets/30947252/c68f0def-e703-4770-8554-be7e1d14e7fc)
 
+# 12_CMD
+
+Good/20 seems a little better than vanilla?
+
 # 14_Oceanlab
 
 Invisible geometry along this edge in Oceanlab
