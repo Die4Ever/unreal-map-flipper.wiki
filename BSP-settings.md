@@ -22,7 +22,7 @@ Optimal/0 fixed it
 
 # 02 warehouse
 
-use optimal/0
+use optimal/0, for the mirrored map use optimal/5 or else the wall with the LAMs on it has no collision
 
 backtracking had a death zone when jumping over the fence
 
