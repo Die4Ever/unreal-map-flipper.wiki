@@ -94,4 +94,4 @@ Lame / 50 seemed to fix this
 
 # 15_Page
 
-underwater with bad BSP settings, Good / 0 seemed to fix it (maybe inconsistent?)
+underwater with bad BSP settings, Good / 5 seemed to fix it (maybe inconsistent?), also need to watch out for the unbirth tube
